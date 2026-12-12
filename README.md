@@ -4,7 +4,7 @@
 across 20 models. Within 15 months of publication, most of the LLM claims we tested either no longer held or showed
 substantially diminished effects. What we know about AI may have a surprisingly short shelf life.
 
-**📖 Blog post: <https://zou-group.github.io/llm-claims-shelf-life/>**
+**📖 Blog post: <https://zou-group.github.io/llm-claims-shelf-life/>** · **[arXiv preprint](https://arxiv.org/abs/2612.14811v1)**
 
 **Authors:** [Owen Queen](https://owenqueen.com/) and [James Zou](https://www.james-zou.com/) (Stanford University)
 
